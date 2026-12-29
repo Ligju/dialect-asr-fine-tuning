@@ -1,0 +1,32 @@
+# Private data, transcripts & models
+audio/
+training_set/
+raw_background_noise/
+background_noise_16k-wav/
+results/
+runs/
+export_friends/
+export_pi/
+tools/
+scripts_old/
+whisper-small-franconian-lora/
+
+# Safety net by file type
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.jsonl
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.hef
+*.zip
+
+# System / Python / secrets
+__pycache__/
+*.pyc
+.env
